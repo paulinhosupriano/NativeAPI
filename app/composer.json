@@ -1,0 +1,18 @@
+{
+  "require": {
+    "paulinhosupriano/passwordcryptphp": "^1.0",
+    "paulinhosupriano/orm": "dev-master",
+    "coffeecode/router": "^2.0",
+    "firebase/php-jwt": "^7.2",
+    "symfony/var-dumper": "^7.4"
+  },
+  "autoload": {
+    "psr-4": {
+      "Controller\\": "controller/",
+      "Core\\": "core/",
+      "Models\\": "models/",
+      "Services\\": "services/",
+      "Resource\\": "Resource/"
+    }
+  }
+}
