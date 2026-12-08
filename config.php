@@ -1,6 +1,6 @@
 <?php
 
-const BASE_URI = 'http://localhost/servicos-api';
+const BASE_URI = 'http://localhost/NativeAPI';
 
 const ORM_CONFIG = [
     "driver"   => "mysql",

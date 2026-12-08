@@ -4,7 +4,6 @@ require_once 'jwt.php';
 require_once 'app/vendor/autoload.php';
 
 use CoffeeCode\Router\Router;
-use Middleware\JWTMiddleware;
 
 $router = new Router(BASE_URI);
 
@@ -22,7 +21,7 @@ $router->post("/me", "Auth\LoginController:login");
 
 $router->namespace('Controller');
 $router->group('painel');
-$router->post('/', 'DashboardController:index', 'dash.home', JWTMiddleware::class);
+$router->post('/', 'DashboardController:index', 'dash.home');
 
 $router->group("error");
 $router->get("/{errcode}", "ErrorController:notFound");
